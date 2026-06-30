@@ -1,7 +1,3 @@
-Aqui está uma estrutura de README clara e direta baseada na análise do arquivo enviado, ideal para destacar no seu perfil profissional do GitHub.
-
----
-
 # 📊 Projeto: Análise de Rotatividade e Desempenho (HR Analytics)
 
 ## 📝 Descrição do Projeto
